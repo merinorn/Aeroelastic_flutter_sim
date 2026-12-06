@@ -31,10 +31,11 @@ This project models a simplified wing plate to extract its fundamental vibration
 | **Mode 2** | *(Baseline)* | `310.6 Hz` | Shifted higher |
 
 ### Mode Shape Visualizations
-![Aluminum Mode 1](<img width="1536" height="677" alt="Aluminium_mode1" src="https://github.com/user-attachments/assets/8147e68f-63c4-46d3-aa93-2bca3aff8751" />
-)
-![Carbon Fiber Mode 1](<img width="1523" height="680" alt="Carbon_fiber_mode1" src="https://github.com/user-attachments/assets/2b6291af-8a05-4b2b-81dd-d16b1236e2c5" />
-)
+![Aluminum Mode 1](images_sim/Aluminium_mode1.png)
+![Aluminum Mode 2](images_sim/Aluminium_mode2.png)
+![Carbon Fiber Mode 1](images_sim/Carbon_fiber_mode1.png)
+![Carbon Fiber Mode 2](images_sim/Carbon_fiber_mode2.png)
+
 
 ### Key Takeaways
 * **Analytical Verification:** The Aluminum Mode 1 result (`28.0 Hz`) closely matches analytical cantilever beam theory (`~27.5–28.5 Hz`), validating the mesh and fixed-root boundary condition.
